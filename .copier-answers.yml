@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v1.0.0
+_src_path: gh:cscosine/cs-project-template
+claude_plugins:
+- cscmake
+description: 'fmt formatting of Eigen matrices (header-only): the cscosine copy of
+    RENyunfan/fmt-eigen'
+kind: library
+project_name: fmt-eigen
